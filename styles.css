@@ -132,6 +132,17 @@ html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 .article-copy a { color: var(--accent-dark); }
 .principles section { padding: 28px 0; border-top: 1px solid var(--line); }
 .principles h2 { margin: 10px 0; }
+.method-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 280px); gap: clamp(35px, 6vw, 90px); align-items: start; }
+.method-content { min-width: 0; }
+.method-sidebar-inner { position: sticky; top: 30px; border-top: 1px solid var(--ink); padding-top: 20px; }
+.method-sidebar h2 { margin: 10px 0; font: 400 28px/1.1 var(--serif); letter-spacing: -.025em; }
+.sidebar-intro, .sidebar-status { color: var(--muted); font-size: 12px; }
+.sidebar-editions { list-style: none; margin: 22px 0; padding: 0; }
+.sidebar-editions li { display: flex; flex-direction: column; gap: 5px; padding: 15px 0; border-top: 1px solid var(--line); }
+.sidebar-editions time { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.sidebar-editions a, .sidebar-editions li > span:not(.sidebar-status) { color: var(--ink); font: 19px/1.2 var(--serif); text-decoration: none; }
+.sidebar-editions a:hover { color: var(--accent-dark); }
+.sidebar-archive { display: inline-block; color: var(--accent-dark); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
 .experiment { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; margin-top: 55px; padding: clamp(24px, 4vw, 55px); background: var(--card); }
 .experiment h2 { margin: 15px 0; }
 .experiment label { display: block; margin-top: 30px; font-size: 12px; font-weight: 700; }
@@ -177,6 +188,8 @@ html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 .back-to-labs a { color: var(--accent-dark); text-decoration: none; }
 @media (max-width: 800px) {
   .experiment { grid-template-columns: 1fr; }
+  .method-layout { grid-template-columns: 1fr; gap: 45px; }
+  .method-sidebar-inner { position: static; }
   .orbit-art { min-height: 220px; }
 }
 @media (max-width: 800px) {

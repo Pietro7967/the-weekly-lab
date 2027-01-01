@@ -76,7 +76,7 @@ Il sito web ([pietro7967.github.io/the-weekly-lab](https://pietro7967.github.io/
 
 Il sito comprende anche **Interactive**, con esperimenti sulla dilatazione del tempo, sulla crescita di una popolazione e sulla diluizione di un acido, e una pagina di **Metodo e trasparenza** sui principi editoriali. Sono modelli didattici semplificati, non strumenti di laboratorio. La modalità scura segue inizialmente le preferenze del dispositivo e può essere cambiata dal menu; la scelta viene salvata nel browser, se disponibile.
 
-La pagina `interactive.html` presenta gli esperimenti per disciplina; le simulazioni hanno pagine dedicate (`fisica.html`, `biologia.html` e `chimica.html`). Il vecchio indirizzo `laboratori.html` resta disponibile.
+La pagina `interactive.html` presenta gli esperimenti per disciplina; le simulazioni hanno pagine dedicate (`fisica.html`, `biologia.html` e `chimica.html`). Il vecchio indirizzo `laboratori.html` resta disponibile. La pagina Metodo mostra le ultime dieci edizioni leggendo lo stesso `edizioni.json` della home.
 
 Il [feed RSS](https://pietro7967.github.io/the-weekly-lab/feed.xml) permette di seguire le nuove edizioni con un lettore RSS, senza iscrizione email. La pagina `rss.html` spiega come utilizzarlo. Il workflow aggiorna il feed insieme al catalogo quando cambiano i PDF, i sommari JSON o `edizioni.json`; per rigenerarlo localmente esegui `python3 scripts/generate_feed.py`. Se cambia il dominio del sito, aggiorna `SITE_URL` nello script e rigenera il feed.
 
