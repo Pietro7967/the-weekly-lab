@@ -1,98 +1,200 @@
 <div align="center">
 
-# 🧪 The Weekly Lab
+# THE WEEKLY LAB
 
-**Scienza, Tecnologia, Ricerca e Cultura Open Source**
+### Scienza · Tecnologia · Ricerca · Open Source
 
-*«La scienza non si racconta per stupire, ma per comprendere.»*
+**La scienza non si racconta per stupire, ma per comprendere.**
 
-[![Sito Online](https://img.shields.io/badge/Sito-GitHub_Pages-2563eb?style=flat-square&logo=github)](https://pietro7967.github.io/the-weekly-lab/)
-[![Formato](https://img.shields.io/badge/Formato-PDF_A4-dc2626?style=flat-square&logo=adobeacrobatreader)](https://pietro7967.github.io/the-weekly-lab/#archivio)
-[![Lingua](https://img.shields.io/badge/Lingua-Italiano-16a34a?style=flat-square)](#)
-[![Stato](https://img.shields.io/badge/Stato-Attivo-0f172a?style=flat-square)](#)
+[🌐 Visita il sito](https://pietro7967.github.io/the-weekly-lab/) · [📚 Archivio](https://pietro7967.github.io/the-weekly-lab/#archivio) · [📖 Metodo editoriale](https://pietro7967.github.io/the-weekly-lab/metodo.html) · [📡 Feed RSS](https://pietro7967.github.io/the-weekly-lab/feed.xml)
 
-[Ultima Edizione](https://pietro7967.github.io/the-weekly-lab/) · [Archivio Completo](https://pietro7967.github.io/the-weekly-lab/#archivio) · [Segnala un tema](https://github.com/Pietro7967/the-weekly-lab/issues)
+---
+
+*Una pubblicazione indipendente per esplorare la ricerca scientifica, comprendere le innovazioni tecnologiche e seguire l'evoluzione della conoscenza.*
 
 </div>
 
 ---
 
-## Indice
-- [Cos'è The Weekly Lab](#-cosè-the-weekly-lab)
-- [Filosofia editoriale e doppio livello di lettura](#-filosofia-editoriale-e-doppio-livello-di-lettura)
-- [Aree scientifiche e criteri di selezione](#-aree-scientifiche-e-criteri-di-selezione)
-- [Architettura del sito e dell'archivio](#-architettura-del-sito-e-dellarchivio)
-- [Struttura del repository](#-struttura-del-repository)
-- [Come pubblicare una nuova edizione](#-come-pubblicare-una-nuova-edizione)
-- [Sincronizzazione con Google Drive](#-sincronizzazione-con-google-drive-opzionale)
-- [Sviluppo locale e personalizzazione](#-sviluppo-locale-e-personalizzazione)
-- [Contribuire e licenza](#-contribuire-e-licenza)
+## 🔬 Il progetto
 
----
+**The Weekly Lab** è una pubblicazione indipendente dedicata alla divulgazione scientifica, alla ricerca, alla tecnologia e alla cultura open source.
 
-## 🔬 Cos'è The Weekly Lab
+Nasce con l'obiettivo di rendere accessibili argomenti scientifici complessi senza rinunciare al rigore, alla precisione e alla trasparenza delle fonti.
 
-**The Weekly Lab** è una pubblicazione periodica indipendente dedicata a **scienza, tecnologia, ricerca e cultura open source**. Nasce con l'obiettivo di offrire un giornale scientifico rigoroso ma leggibile, lontano sia dalla semplice rassegna stampa sia dal sensazionalismo divulgativo.
+La pubblicazione attraversa diversi ambiti del sapere:
 
-Ogni numero viene impaginato in **formato PDF A4 (5–6 pagine effettive)** e reso consultabile attraverso questo sito statico ospitato su **GitHub Pages**, che mette in evidenza l'ultima uscita e raccoglie l'archivio ordinato delle edizioni precedenti.
+- **Fisica e cosmologia** — dalle particelle elementari alla struttura dell'universo.
+- **Chimica e scienza dei materiali** — nuove sostanze, proprietà della materia e applicazioni tecnologiche.
+- **Biologia e biotecnologie** — evoluzione, genetica, biodiversità e sistemi viventi.
+- **Tecnologia e informatica** — intelligenza artificiale, calcolo, elettronica e innovazione.
+- **Ricerca e frontiere scientifiche** — risultati emergenti, nuove ipotesi e questioni ancora aperte.
+- **Open source** — strumenti, progetti e conoscenza accessibile.
 
----
+Il progetto non vuole limitarsi a raccontare le scoperte: vuole mostrare come vengono ottenute, quali evidenze le sostengono e quali domande rimangono senza risposta.
 
-## 📖 Filosofia editoriale e doppio livello di lettura
+## 🧭 Le sezioni
 
-Il principio guida della testata è sintetizzato nel motto:
+| Sezione | Descrizione |
+|---|---|
+| **Magazine** | Edizioni periodiche dedicate alle principali novità scientifiche e tecnologiche. |
+| **Archivio** | Raccolta delle edizioni pubblicate, consultabili e scaricabili. |
+| **Interactive Lab** | Esperimenti, simulazioni e strumenti interattivi per esplorare concetti scientifici. |
+| **Metodo** | Principi editoriali, criteri di verifica e politica di trasparenza. |
+| **Knowledge Base** | Area di approfondimento scientifico in evoluzione, pensata per collegare concetti, fonti e articoli. |
 
-> *«La scienza non si racconta per stupire, ma per comprendere.»*
+## 📰 Il Magazine
 
-Non ci si limita a elencare cosa è stato scoperto: ogni trattazione cerca di chiarire **come lo sappiamo**, **perché è rilevante**, **quali limiti restano aperti** e **quali conseguenze concrete** possono emergere.
+Le edizioni vengono pubblicate in formato PDF e raccolte nell'archivio online.
 
-Per parlare contemporaneamente a pubblici diversi senza abbassare il rigore, ogni articolo principale adotta una **struttura a doppio livello**:
+Ogni numero presenta una selezione di argomenti provenienti da diversi settori della ricerca, con particolare attenzione a:
 
-| Sezione / Livello | Rivolta a | Contenuto principale |
-| :--- | :--- | :--- |
-| **Corpo giornalistico & *In poche parole*** | **Outsider** (lettore curioso) | Racconto chiaro e coinvolgente, fenomeno spiegato senza gergo opaco, sintesi in 1–2 frasi e impatto pratico o concettuale. |
-| ***Sotto il cofano* & *Cosa rimane da capire*** | **Insider** (lettore tecnico) | Metodologie sperimentali, parametri quantitativi, modelli o architetture, limiti dei dati, riferimenti alle fonti e questioni ancora aperte. |
+- novità scientifiche rilevanti;
+- risultati di ricerca recenti;
+- innovazioni tecnologiche;
+- implicazioni e applicazioni;
+- limiti, incertezze e prospettive future.
 
----
+**Leggi le edizioni:**  
+[The Weekly Lab — Magazine](https://pietro7967.github.io/the-weekly-lab/)
 
-## 🧠 Aree scientifiche e criteri di selezione
+## ⚗️ Metodo scientifico ed editoriale
 
-La redazione monitora quattro grandi ambiti disciplinari, privilegiando risultati verificabili, avanzamenti metodologici concreti, nuove evidenze sperimentali e sviluppi che affinano o mettono alla prova modelli precedenti:
+La credibilità di una pubblicazione scientifica dipende non soltanto dalle informazioni che presenta, ma anche dal modo in cui le seleziona, verifica e comunica.
 
-- **Fisica e Astrofisica:** fisica teorica e matematica, relatività generale e cosmologia, fisica quantistica, fisica nucleare e subnucleare, astrofisica e astronomia, materia condensata, fusione nucleare, onde gravitazionali, metrologia.
-- **Chimica e Materiali:** chimica organica e inorganica, chimica fisica, catalisi, elettrochimica, chimica computazionale, scienza dei materiali, nanotecnologie, chimica sostenibile.
-- **Biologia e Neuroscienze:** biologia molecolare e cellulare, genetica ed epigenetica, evoluzione, biologia sintetica, microbiologia, neuroscienze, biotecnologie, ecologia e biodiversità.
-- **Informatica, Tecnologia e Open Source:** intelligenza artificiale, machine learning e deep learning, algoritmi e strutture dati, architetture hardware, supercalcolo, sicurezza informatica, robotica, quantum computing, software scientifico e open source.
+The Weekly Lab adotta alcuni principi fondamentali:
 
----
+1. **Verificabilità:** privilegiare fonti primarie, pubblicazioni scientifiche e documentazione istituzionale.
+2. **Contestualizzazione:** spiegare il contesto di una scoperta, evitando interpretazioni isolate.
+3. **Distinzione delle evidenze:** separare conoscenze consolidate, risultati preliminari, modelli teorici e ipotesi.
+4. **Trasparenza:** dichiarare limiti, incertezze e possibili interpretazioni alternative.
+5. **Accessibilità:** rendere comprensibili argomenti complessi senza alterarne il significato scientifico.
+6. **Correggibilità:** riconoscere e correggere eventuali errori.
 
-## 🌐 Architettura del sito e dell'archivio
+L'intelligenza artificiale può essere utilizzata come strumento di supporto alla ricerca e alla produzione editoriale, ma non costituisce una fonte scientifica autonoma. Le informazioni e i riferimenti devono essere verificati.
 
-Il sito web ([pietro7967.github.io/the-weekly-lab](https://pietro7967.github.io/the-weekly-lab/)) è progettato come vetrina editoriale e archivio consultabile:
+La carta metodologica completa è disponibile nella sezione [Metodo](https://pietro7967.github.io/the-weekly-lab/metodo.html).
 
-1. **Sezione "Ultima edizione":** mette in primo piano il numero più recente con data, numero/anno editoriale, sintesi dei contenuti e accesso rapido alla lettura o al download del PDF.
-2. **Sezione `#archivio`:** raccoglie le edizioni disponibili ordinate dalla più recente alla più vecchia, con possibilità di consultare l'anteprima o aprire il file PDF completo.
-3. **File `edizioni.json`:** funge da indice leggero e leggibile da JavaScript per popolare le schede sul sito, unendo metadati automatici e descrizioni editoriali curate manualmente.
-
-Il sito comprende anche **Interactive**, con esperimenti sulla dilatazione del tempo, sulla crescita di una popolazione e sulla diluizione di un acido, e una pagina di **Metodo e trasparenza** sui principi editoriali. Sono modelli didattici semplificati, non strumenti di laboratorio. La modalità scura segue inizialmente le preferenze del dispositivo e può essere cambiata dal menu; la scelta viene salvata nel browser, se disponibile.
-
-La pagina `interactive.html` presenta 15 esperimenti per disciplina, tra cui orbite, decadimento, enzimi, gas, onde sismiche e colori digitali. Il vecchio indirizzo `laboratori.html` resta disponibile. La pagina Metodo mostra le ultime dieci edizioni leggendo lo stesso `edizioni.json` della home.
-
-Il [feed RSS](https://pietro7967.github.io/the-weekly-lab/feed.xml) permette di seguire le nuove edizioni con un lettore RSS, senza iscrizione email. La pagina `rss.html` spiega come utilizzarlo. Il workflow aggiorna il feed insieme al catalogo quando cambiano i PDF, i sommari JSON o `edizioni.json`; per rigenerarlo localmente esegui `python3 scripts/generate_feed.py`. Se cambia il dominio del sito, aggiorna `SITE_URL` nello script e rigenera il feed.
-
----
-
-## 🗂 Struttura del repository
+## 🏗️ Struttura del repository
 
 ```text
 the-weekly-lab/
-├── index.html                        # Struttura della pagina (Masthead, Ultima edizione, #archivio)
-├── styles.css                        # Foglio di stile editoriale tipografico e responsive
-├── app.js                            # Logica di caricamento, ordinamento e anteprima PDF
-├── edizioni.json                     # Indice strutturato con metadati e sommari delle edizioni
-├── edizioni/                         # Archivio dei file PDF A4 (5–6 pagine per numero)
-│   └── The_Weekly_Lab_Ed_00_2026-12-31.pdf
-├── .github/
-│   └── workflows/
-│       └── update-editions.yml       # Automazione per aggiornare edizioni.json al caricamento dei PDF
-└── README.md
+│
+├── index.html              # Homepage e Magazine
+├── metodo.html             # Carta metodologica
+├── interactive.html        # Sezione Interactive Lab
+├── rss.html                # Informazioni sul feed RSS
+│
+├── styles.css              # Stili e identità grafica
+├── theme.js                # Gestione del tema
+├── app.js                  # Logica del Magazine e dell'archivio
+│
+├── edizioni.json           # Registro delle edizioni
+├── feed.xml                # Feed RSS
+│
+├── edizioni/               # Edizioni PDF
+│
+└── README.md               # Documentazione del progetto
+```
+
+La struttura può evolvere con l'introduzione di nuove sezioni e strumenti.
+
+## 🛠️ Tecnologie
+
+Il sito utilizza tecnologie web standard, con l'obiettivo di mantenere il progetto leggero, accessibile e facilmente mantenibile.
+
+| Tecnologia | Utilizzo |
+|---|---|
+| HTML5 | Struttura e contenuti |
+| CSS3 | Impaginazione, responsive design e temi |
+| JavaScript | Interattività e gestione dinamica dei contenuti |
+| JSON | Registro strutturato delle edizioni |
+| XML / RSS 2.0 | Distribuzione degli aggiornamenti |
+| GitHub | Versionamento e gestione del codice |
+| GitHub Pages | Pubblicazione del sito |
+
+Non è necessario un backend dedicato per il funzionamento delle funzionalità attualmente implementate.
+
+## 🚀 Consultazione e sviluppo
+
+### Consultare il sito
+
+Il progetto è disponibile pubblicamente:
+
+**https://pietro7967.github.io/the-weekly-lab/**
+
+### Eseguire localmente
+
+È possibile scaricare o clonare il repository:
+
+```bash
+git clone https://github.com/pietro7967/the-weekly-lab.git
+cd the-weekly-lab
+```
+
+Per avviare un server locale con Python:
+
+```bash
+python3 -m http.server 8000
+```
+
+Aprire quindi:
+
+```text
+http://localhost:8000
+```
+
+L'utilizzo di un server locale permette di testare correttamente il caricamento dei file JSON e delle risorse statiche.
+
+## 📡 Aggiornamenti
+
+The Weekly Lab mette a disposizione un feed RSS per seguire le nuove pubblicazioni.
+
+**Feed RSS:**
+
+https://pietro7967.github.io/the-weekly-lab/feed.xml
+
+È possibile aggiungerlo a un qualsiasi lettore RSS compatibile, senza necessità di registrazione.
+
+## 🗺️ Sviluppi futuri
+
+Il progetto è in evoluzione. Le direzioni di sviluppo comprendono:
+
+- [ ] Espansione dell'archivio.
+- [ ] Implementazione di una Knowledge Base scientifica.
+- [ ] Collegamenti tra articoli, concetti scientifici e pubblicazioni originali.
+- [ ] Ampliamento dell'Interactive Lab con simulazioni e strumenti scientifici.
+- [ ] Miglioramento dell'indicizzazione e della reperibilità dei contenuti.
+- [ ] Potenziamento dell'accessibilità e dell'esperienza di lettura.
+- [ ] Introduzione di metadati strutturati per i contenuti editoriali.
+- [ ] Miglioramento progressivo della documentazione tecnica.
+
+## 🤝 Contributi
+
+The Weekly Lab è un progetto indipendente.
+
+Suggerimenti, segnalazioni di errori, proposte di miglioramento e contributi tecnici sono benvenuti.
+
+Per segnalare un problema o proporre una modifica è possibile utilizzare la sezione **Issues** del repository.
+
+Ogni contributo dovrebbe rispettare i principi di verificabilità, trasparenza e rigore scientifico che caratterizzano il progetto.
+
+## 📄 Licenza
+
+La licenza del repository e quella dei contenuti editoriali devono essere considerate separatamente.
+
+Salvo diversa indicazione, la pubblicazione dei contenuti non implica automaticamente il rilascio dei relativi diritti di riproduzione o riutilizzo.
+
+---
+
+<div align="center">
+
+### THE WEEKLY LAB
+
+**Osservare. Comprendere. Verificare.**
+
+*La curiosità è un metodo.*
+
+[🌐 Sito ufficiale](https://pietro7967.github.io/the-weekly-lab/) · [💻 Repository GitHub](https://github.com/pietro7967/the-weekly-lab)
+
+</div>
