@@ -38,8 +38,12 @@ function createMeta(edition) {
 
 function createSummary(edition) {
   const list = element("ul", "summary");
-  (edition.sommario || []).forEach((item) => list.append(element("li", "", item)));
+  summaryFor(edition).forEach((item) => list.append(element("li", "", item)));
   return list;
+}
+
+function summaryFor(edition) {
+  return edition.sommario?.length ? edition.sommario : (edition.sommarioAutomatico || []);
 }
 
 function createActions(edition) {
@@ -91,7 +95,7 @@ function renderLatest(edition) {
   const card = element("article", "feature");
   const content = element("div", "feature-content");
   content.append(createMeta(edition), element("h3", "", edition.titolo));
-  if (edition.sommario?.length) {
+  if (summaryFor(edition).length) {
     content.append(element("p", "feature-description", "In questo numero"), createSummary(edition));
   }
   content.append(createActions(edition));
@@ -103,7 +107,7 @@ function renderArchive() {
   const query = search.value.trim().toLocaleLowerCase("it");
   const selectedYear = year.value;
   const filtered = previousEditions.filter((edition) => {
-    const text = [edition.numero, edition.titolo, edition.annoEditoriale, ...(edition.sommario || [])]
+    const text = [edition.numero, edition.titolo, edition.annoEditoriale, ...summaryFor(edition)]
       .filter(Boolean).join(" ").toLocaleLowerCase("it");
     return (!selectedYear || edition.data.startsWith(`${selectedYear}-`)) && (!query || text.includes(query));
   });
@@ -118,7 +122,7 @@ function renderArchive() {
   filtered.forEach((edition) => {
     const card = element("article", "archive-card");
     card.append(createMeta(edition), element("h3", "", edition.titolo));
-    if (edition.sommario?.length) card.append(createSummary(edition));
+    if (summaryFor(edition).length) card.append(createSummary(edition));
     card.append(createActions(edition));
     archive.append(card);
   });
@@ -132,7 +136,8 @@ function validateEdition(edition) {
     !Number.isNaN(date.valueOf()) && date.toISOString().slice(0, 10) === edition.data &&
     typeof edition.titolo === "string" &&
     (edition.annoEditoriale === undefined || typeof edition.annoEditoriale === "string") &&
-    (edition.sommario === undefined || (Array.isArray(edition.sommario) && edition.sommario.every((item) => typeof item === "string")));
+    (edition.sommario === undefined || (Array.isArray(edition.sommario) && edition.sommario.every((item) => typeof item === "string"))) &&
+    (edition.sommarioAutomatico === undefined || (Array.isArray(edition.sommarioAutomatico) && edition.sommarioAutomatico.every((item) => typeof item === "string")));
 }
 
 async function loadEditions() {
