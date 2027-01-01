@@ -10,8 +10,8 @@
   } catch (error) {
     console.warn("Preferenza del tema non disponibile:", error);
   }
-  const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
-  let theme = saved === "dark" || saved === "light" ? saved : (systemDark.matches ? "dark" : "light");
+  const systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  let theme = saved === "dark" || saved === "light" ? saved : (systemDark ? "dark" : "light");
 
   function applyTheme() {
     document.documentElement.dataset.theme = theme;
