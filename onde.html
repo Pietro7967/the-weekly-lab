@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Che legame c'è tra la frequenza di un suono e la sua lunghezza d'onda?">
+  <title>La lunghezza di un'onda — The Weekly Lab Interactive</title>
+  <link rel="stylesheet" href="./styles.css?v=20270101-6">
+  <script src="./theme.js?v=20270101-2" defer></script>
+  <script src="./simulazioni.js?v=20270101-1" defer></script>
+</head>
+<body data-experiment="onde">
+  <div class="page-shell">
+    <header class="sub-header">
+      <a class="sub-brand" href="./index.html">The Weekly Lab<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <div class="nav-links"><a href="./index.html">Magazine</a><a href="./index.html#archivio">Archivio</a><a href="./interactive.html?v=20270101-5" aria-current="page">Interactive</a><a href="./metodo.html?v=carta-20270101-2">Metodo</a></div>
+        <button class="theme-toggle" type="button" aria-label="Modalità scura" aria-pressed="false" title="Modalità scura" hidden>
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z"/></svg>
+          <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main class="article-page">
+      <p class="eyebrow">The Weekly Lab Interactive / Fisica / Esperimento 05</p>
+      <h1>La lunghezza di un&#x27;onda<span class="brand-dot">.</span></h1>
+      <p class="article-lead">Che legame c&#x27;è tra la frequenza di un suono e la sua lunghezza d&#x27;onda?</p>
+      <section class="experiment" aria-labelledby="experiment-heading">
+        <div>
+          <p class="eyebrow">Onde sonore / Aria</p>
+          <h2 id="experiment-heading">La distanza tra due creste</h2>
+          <p>Consideriamo un&#x27;onda sonora con velocità di propagazione fissata a 343 m/s, un valore approssimativo per l&#x27;aria a 20 °C. Modifica la frequenza.</p>
+          <label for="control">Frequenza</label>
+          <div class="range-row"><input id="control" type="range" min="100" max="1000" step="10" value="500"><output id="selected" for="control">—</output></div>
+          <p class="experiment-note">La velocità del suono nel modello resta costante.</p>
+          <div class="results" aria-live="polite"><div><span>Lunghezza d&#x27;onda</span><strong id="primary-result">—</strong></div><div><span>Periodo</span><strong id="secondary-result">—</strong></div></div>
+          <p id="experiment-detail" aria-live="polite"></p>
+          <noscript>Attiva JavaScript per utilizzare l'esperimento interattivo.</noscript>
+        </div>
+        <div class="ph-visual" aria-hidden="true"><div class="ph-ring simulation-ring"><strong id="visual-result">—</strong></div><span class="art-caption">Lunghezza d&#x27;onda</span></div>
+      </section>
+      <div class="article-copy"><h2>Il modello, in breve</h2><p>A velocità costante, all&#x27;aumentare della frequenza diminuisce la lunghezza d&#x27;onda. Questo modello non riproduce il suono e non tiene conto delle variazioni di temperatura, umidità o mezzo di propagazione.</p><p class="formula">λ = v / f &nbsp; · &nbsp; T = 1 / f</p><p>λ è la lunghezza d&#x27;onda, v la velocità, f la frequenza e T il periodo. Il periodo visualizzato è espresso in millisecondi.</p></div>
+      <p class="back-to-labs"><a href="./interactive.html?v=20270101-5">← Tutti i laboratori</a></p>
+    </main>
+    <footer class="footer"><div><p class="footer-brand">The Weekly Lab<span class="brand-dot">.</span></p><p>Scienza, Tecnologia e Open Source</p></div><p>La curiosità è un metodo.</p><a href="./index.html">Torna alla rivista ↑</a></footer>
+  </div>
+</body>
+</html>
