@@ -86,6 +86,22 @@ function createArt() {
   return art;
 }
 
+function createCover(edition) {
+  const expectedStem = edition.fileName.slice(0, -4) + "_post";
+  const name = edition.copertinaAutomatica;
+  if (typeof name !== "string" ||
+      ![".jpg", ".jpeg", ".png", ".webp"].some((ext) => name === expectedStem + ext)) {
+    return createArt();
+  }
+  const cover = element("div", "feature-cover");
+  const image = element("img", "cover-image");
+  image.alt = `Immagine di copertina: ${edition.titolo}`;
+  image.addEventListener("error", () => cover.replaceWith(createArt()), { once: true });
+  image.src = `./edizioni/${encodeURIComponent(name)}`;
+  cover.append(image);
+  return cover;
+}
+
 function renderLatest(edition) {
   latest.replaceChildren();
   if (!edition) {
@@ -99,7 +115,7 @@ function renderLatest(edition) {
     content.append(element("p", "feature-description", "In questo numero"), createSummary(edition));
   }
   content.append(createActions(edition));
-  card.append(content, createArt());
+  card.append(content, createCover(edition));
   latest.append(card);
 }
 

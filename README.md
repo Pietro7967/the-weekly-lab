@@ -58,6 +58,12 @@ Ogni numero presenta una selezione di argomenti provenienti da diversi settori d
 **Leggi le edizioni:**  
 [The Weekly Lab — Magazine](https://pietro7967.github.io/the-weekly-lab/)
 
+### Immagine di copertina
+
+Per associare un'immagine a un'edizione, caricala in `edizioni/` con lo stesso nome del PDF e il suffisso `_post`, ad esempio `The_Weekly_Lab_Ed_01_2027-01-01_post.jpg` per `The_Weekly_Lab_Ed_01_2027-01-01.pdf`. Sono supportati i formati `.jpg`, `.jpeg`, `.png` e `.webp` (estensioni minuscole); usa una sola immagine per edizione.
+
+Il workflow aggiorna automaticamente `edizioni.json` quando l'immagine viene aggiunta o rimossa. La copertina dell'edizione più recente appare nella home; se manca o non è caricabile, viene mostrata la grafica originale.
+
 ## ⚗️ Metodo scientifico ed editoriale
 
 La credibilità di una pubblicazione scientifica dipende non soltanto dalle informazioni che presenta, ma anche dal modo in cui le seleziona, verifica e comunica.

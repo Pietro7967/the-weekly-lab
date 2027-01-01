@@ -5,6 +5,10 @@ on:
     paths:
       - 'edizioni/*.pdf'
       - 'edizioni/*.json'
+      - 'edizioni/*.jpg'
+      - 'edizioni/*.jpeg'
+      - 'edizioni/*.png'
+      - 'edizioni/*.webp'
       - 'edizioni.json'
   workflow_dispatch:
 

@@ -56,6 +56,18 @@ def main():
             edition["sommarioAutomatico"] = summary
         else:
             edition.pop("sommarioAutomatico", None)
+        covers = [
+            path.with_name(f"{path.stem}_post{extension}")
+            for extension in (".jpg", ".jpeg", ".png", ".webp")
+            if path.with_name(f"{path.stem}_post{extension}").is_file()
+        ]
+        if len(covers) > 1:
+            raise ValueError(f"Più immagini di copertina per {path.name}: " +
+                             ", ".join(cover.name for cover in covers))
+        if covers:
+            edition["copertinaAutomatica"] = covers[0].name
+        else:
+            edition.pop("copertinaAutomatica", None)
         editions.append(edition)
 
     editions.sort(key=lambda edition: (edition["data"], int(edition["numero"]), edition["numero"]), reverse=True)

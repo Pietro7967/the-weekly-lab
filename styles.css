@@ -62,6 +62,8 @@ button, select { cursor: pointer; }
 .button.secondary { color: var(--ink); background: transparent; }
 .button.secondary:hover { color: var(--on-ink); background: var(--ink); }
 .availability { margin: 15px 0 0; color: #596456; font-size: 12px; }
+.feature-cover { display: grid; place-items: center; min-width: 0; padding: 20px; background: #d3dac8; }
+.cover-image { display: block; width: auto; height: auto; max-width: 100%; max-height: 560px; }
 .feature-art { position: relative; overflow: hidden; min-height: 380px; background: #d3dac8; display: grid; place-items: center; }
 .feature-art::before { content: ""; position: absolute; inset: 20px; border: 1px solid rgba(75, 96, 65, .25); }
 .feature-art svg { width: min(80%, 440px); height: auto; }
@@ -197,6 +199,7 @@ html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
   .page-shell { width: min(100% - 40px, 1360px); }
   .feature { grid-template-columns: 1fr; }
   .feature-art { min-height: 300px; grid-row: 1; }
+  .feature-cover { grid-row: 1; }
   .feature-art svg { width: min(65%, 310px); }
   .archive-grid { grid-template-columns: repeat(2, 1fr); }
   .archive-section { padding: 80px 0; }
