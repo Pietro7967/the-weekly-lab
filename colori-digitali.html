@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quanti colori teorici si possono rappresentare aumentando i bit per canale?">
+  <title>I colori di un pixel — The Weekly Lab Interactive</title>
+  <link rel="stylesheet" href="./styles.css?v=20270101-6">
+  <script src="./theme.js?v=20270101-2" defer></script>
+  <script src="./nuovi-laboratori.js?v=20270101-1" defer></script>
+</head>
+<body data-experiment="pixel">
+  <div class="page-shell">
+    <header class="sub-header">
+      <a class="sub-brand" href="./index.html">The Weekly Lab<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <div class="nav-links"><a href="./index.html">Magazine</a><a href="./index.html#archivio">Archivio</a><a href="./interactive.html?v=20270101-6" aria-current="page">Interactive</a><a href="./metodo.html?v=carta-20270101-2">Metodo</a></div>
+        <button class="theme-toggle" type="button" aria-label="Modalità scura" aria-pressed="false" title="Modalità scura" hidden>
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z"/></svg>
+          <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main class="article-page">
+      <p class="eyebrow">The Weekly Lab Interactive / Informatica / Esperimento 15</p>
+      <h1>I colori di un pixel<span class="brand-dot">.</span></h1>
+      <p class="article-lead">Quanti colori teorici si possono rappresentare aumentando i bit per canale?</p>
+      <section class="experiment" aria-labelledby="experiment-heading">
+        <div><p class="eyebrow">Informatica / Esperimento 15</p><h2 id="experiment-heading">Tre canali, molti colori</h2>
+          <p>Consideriamo un&#x27;immagine RGB con lo stesso numero di bit indipendenti per ciascuno dei tre canali. Modifica la profondità di ogni canale.</p><label for="control">Profondità per canale</label>
+          <div class="range-row"><input id="control" type="range" min="1" max="8" step="1" value="8"><output id="selected" for="control">—</output></div>
+          <p class="experiment-note">Il modello usa tre canali RGB, senza trasparenza.</p>
+          <div class="results" aria-live="polite"><div><span>Livelli per canale</span><strong id="primary-result">—</strong></div><div><span>Combinazioni RGB</span><strong id="secondary-result">—</strong></div></div>
+          <p id="experiment-detail" aria-live="polite"></p><noscript>Attiva JavaScript per utilizzare l'esperimento interattivo.</noscript>
+        </div>
+        <div class="ph-visual" aria-hidden="true"><div class="ph-ring simulation-ring"><strong id="visual-result">—</strong></div><span class="art-caption">Livelli per canale</span></div>
+      </section>
+      <div class="article-copy"><h2>Il modello, in breve</h2><p>Con n bit si rappresentano 2ⁿ livelli per canale. Il numero di combinazioni codificabili non coincide necessariamente con i colori distinguibili dall&#x27;occhio o riproducibili da uno schermo.</p><p class="formula">Livelli = 2<sup>n</sup> &nbsp; · &nbsp; combinazioni = (2<sup>n</sup>)³</p><p>Il calcolo conta combinazioni numeriche RGB e non considera profili colore, compressione o canale alfa.</p></div>
+      <p class="back-to-labs"><a href="./interactive.html?v=20270101-6">← Tutti i laboratori</a></p>
+    </main>
+    <footer class="footer"><div><p class="footer-brand">The Weekly Lab<span class="brand-dot">.</span></p><p>Scienza, Tecnologia e Open Source</p></div><p>La curiosità è un metodo.</p><a href="./index.html">Torna alla rivista ↑</a></footer>
+  </div>
+</body>
+</html>
