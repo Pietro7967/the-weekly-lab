@@ -147,6 +147,22 @@ html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 .orbit-ship { position: absolute; top: 10%; right: 12%; color: var(--accent-dark); font-size: 30px; }
 .art-caption { color: var(--accent-dark); text-align: center; text-transform: uppercase; letter-spacing: .12em; font-size: 9px; font-weight: 700; }
 .formula { padding: 20px; background: var(--card); font-family: var(--serif); overflow-wrap: anywhere; }
+.laboratory-list { margin-top: 85px; }
+.lab-section { padding-top: 85px; scroll-margin-top: 20px; }
+.lab-section + .lab-section { margin-top: 85px; border-top: 1px solid var(--line); }
+.lab-title { margin: 15px 0; font: 400 clamp(36px, 5vw, 58px)/1.05 var(--serif); letter-spacing: -.035em; }
+.experiment h3, .article-copy h3 { margin: 15px 0; font: 400 28px/1.2 var(--serif); }
+.population-figure, .ph-visual { display: grid; align-content: center; justify-items: center; gap: 18px; margin: 0; min-height: 250px; }
+.population-figure svg { width: 100%; max-width: 380px; overflow: visible; }
+.population-figure text { fill: var(--muted); font: 10px var(--sans); }
+.chart-grid { fill: none; stroke: var(--line); stroke-width: 1; }
+.chart-curve { fill: none; stroke: var(--accent-dark); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.population-figure figcaption { color: var(--muted); font: italic 13px var(--serif); text-align: center; }
+.ph-ring { width: min(230px, 75%); aspect-ratio: 1; border: 1px solid var(--accent-dark); border-radius: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--accent-dark); }
+.ph-ring span { font: italic 20px var(--serif); }
+.ph-ring strong { font: 400 65px/1 var(--serif); }
+.back-to-labs { margin-top: 80px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.back-to-labs a { color: var(--accent-dark); text-decoration: none; }
 @media (max-width: 800px) {
   .experiment { grid-template-columns: 1fr; }
   .orbit-art { min-height: 220px; }

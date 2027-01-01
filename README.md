@@ -74,7 +74,7 @@ Il sito web ([pietro7967.github.io/the-weekly-lab](https://pietro7967.github.io/
 2. **Sezione `#archivio`:** raccoglie le edizioni disponibili ordinate dalla più recente alla più vecchia, con possibilità di consultare l'anteprima o aprire il file PDF completo.
 3. **File `edizioni.json`:** funge da indice leggero e leggibile da JavaScript per popolare le schede sul sito, unendo metadati automatici e descrizioni editoriali curate manualmente.
 
-Il sito comprende anche **Interactive**, con un esperimento sulla dilatazione del tempo nella relatività ristretta, e una pagina di **Metodo e trasparenza** sui principi editoriali. La modalità scura segue inizialmente le preferenze del dispositivo e può essere cambiata dal menu; la scelta viene salvata nel browser, se disponibile.
+Il sito comprende anche **Interactive**, con esperimenti sulla dilatazione del tempo, sulla crescita di una popolazione e sulla diluizione di un acido, e una pagina di **Metodo e trasparenza** sui principi editoriali. Sono modelli didattici semplificati, non strumenti di laboratorio. La modalità scura segue inizialmente le preferenze del dispositivo e può essere cambiata dal menu; la scelta viene salvata nel browser, se disponibile.
 
 ---
 
