@@ -102,11 +102,18 @@ html[data-theme="dark"] .masthead-bottom,
 html[data-theme="dark"] .feature-description,
 html[data-theme="dark"] .summary,
 html[data-theme="dark"] .availability { color: var(--body-muted); }
-.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.site-nav { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.site-nav::before { content: ""; }
+.nav-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0 clamp(16px, 3vw, 42px); }
 .site-nav a, .theme-toggle { color: var(--ink); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
+.site-nav a { position: relative; padding: 12px 0; }
 .site-nav a:hover, .site-nav [aria-current="page"] { color: var(--accent-dark); }
-.theme-toggle { margin-left: auto; padding: 7px 10px; border: 1px solid var(--line); background: transparent; }
-.theme-toggle:hover { border-color: var(--accent-dark); }
+.site-nav [aria-current="page"]::after { content: ""; position: absolute; bottom: 5px; left: 0; right: 0; height: 1px; background: var(--accent-dark); }
+.theme-toggle { width: 44px; height: 44px; padding: 11px; border: 0; border-radius: 50%; background: transparent; color: var(--accent-dark); }
+.theme-toggle:hover { background: var(--card); }
+.theme-toggle svg { display: block; width: 22px; height: 22px; }
+.theme-toggle .icon-sun, html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 .explore-section { padding: 0 0 100px; }
 .explore-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .explore-card { padding: 35px; background: var(--card); }
@@ -154,8 +161,8 @@ html[data-theme="dark"] .availability { color: var(--body-muted); }
   .archive-section { padding: 80px 0; }
 }
 @media (max-width: 560px) {
-  .site-nav { gap: 10px 16px; }
-  .theme-toggle { margin-left: 0; }
+  .nav-links { gap: 0 14px; }
+  .site-nav a { font-size: 9px; }
   .explore-grid { grid-template-columns: 1fr; }
   .explore-section { padding-bottom: 70px; }
   .article-page { padding: 55px 0 70px; }

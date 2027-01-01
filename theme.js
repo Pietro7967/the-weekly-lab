@@ -16,7 +16,7 @@
   function applyTheme() {
     document.documentElement.dataset.theme = theme;
     button.setAttribute("aria-pressed", String(theme === "dark"));
-    button.textContent = theme === "dark" ? "Modalità chiara" : "Modalità scura";
+    button.title = theme === "dark" ? "Passa alla modalità chiara" : "Passa alla modalità scura";
   }
 
   applyTheme();
