@@ -6,6 +6,19 @@
   },
   "edizioni": [
     {
+      "numero": "01",
+      "data": "2027-01-01",
+      "fileName": "The_Weekly_Lab_Ed_01_2027-01-01.pdf",
+      "titolo": "Edizione 01 — 1 gennaio 2027",
+      "annoEditoriale": "",
+      "sommario": [],
+      "sommarioAutomatico": [
+        "Frontiera: l'IA piazza i difetti nei superconduttori, corrente critica fino a 15 volte in simulazione",
+        "Fisica e chimica: energia oscura che si addensa, zolfo fuso nelle batterie litio-zolfo",
+        "Biologia: la variante dei centenari che ripara il DNA; Tecnologia: calendario post-quantistico accelerato"
+      ]
+    },
+    {
       "numero": "00",
       "annoEditoriale": "Anno I",
       "data": "2026-12-31",
