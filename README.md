@@ -1,6 +1,10 @@
 # The Weekly Lab
 
-Sito statico per una rivista indipendente di scienza, tecnologia e open source. Non richiede compilazione né dipendenze.
+Benvenuti in **The Weekly Lab**, una rivista indipendente dedicata alla scienza, alla tecnologia e all'open source. Nasce dalla curiosità e dal desiderio di rendere idee e scoperte accessibili a chi vuole capire il mondo, una lettura alla volta.
+
+> La scienza non si racconta per stupire, ma per comprendere.
+
+Il sito è statico e non richiede compilazione né dipendenze.
 
 ## Pubblicazione su GitHub Pages
 
@@ -21,5 +25,19 @@ Il workflow **Pubblica su Pages** pubblica la root di `main` anche dopo il compl
 ## Personalizzare i contenuti
 
 Modifica `titolo`, `annoEditoriale` e l'elenco di stringhe `sommario` in `edizioni.json` dopo che il PDF è stato indicizzato. Puoi aggiungere anche altri campi editoriali: la sincronizzazione li conserva per i file già presenti. I campi `numero`, `data` e `fileName` sono invece ricavati dal nome del PDF. Le nuove edizioni ricevono un titolo predefinito e un sommario vuoto; l'anno editoriale può essere aggiunto manualmente.
+
+### Sommari generati da Muse
+
+Per visualizzare un sommario automatico, configura Muse affinché carichi, insieme a ogni PDF, un file JSON nella stessa cartella `edizioni/`, con lo stesso nome del PDF ma estensione `.json`. Ad esempio, per `The_Weekly_Lab_Ed_01_2027-01-07.pdf`, il file deve chiamarsi `The_Weekly_Lab_Ed_01_2027-01-07.json` e contenere esclusivamente un array JSON di stringhe:
+
+```json
+[
+  "Fisica: titolo o breve descrizione",
+  "Biologia: titolo o breve descrizione",
+  "Tecnologia e open source: titolo o breve descrizione"
+]
+```
+
+Il workflow legge il file anche se arriva dopo il PDF e salva il contenuto in `sommarioAutomatico`. Un `sommario` manuale non vuoto ha sempre la precedenza e non viene modificato. Se il JSON non è valido il workflow termina con un errore, senza aggiornare il catalogo. Senza il file JSON non viene generato alcun sommario: il sito non estrae né riassume autonomamente il PDF.
 
 Per rimuovere un'edizione, elimina il relativo PDF: alla successiva sincronizzazione sarà rimossa anche dal catalogo, con i suoi metadati.
