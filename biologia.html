@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Esplora un modello di crescita con risorse limitate.">
+  <title>Una popolazione che cresce — The Weekly Lab Interactive</title>
+  <link rel="stylesheet" href="./styles.css?v=20270101-4">
+  <script src="./theme.js?v=20270101-2" defer></script>
+  <script src="./laboratori.js?v=20270101-2" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="sub-header">
+      <a class="sub-brand" href="./index.html">The Weekly Lab<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <div class="nav-links"><a href="./index.html">Magazine</a><a href="./index.html#archivio">Archivio</a><a href="./interactive.html?v=20270101-4" aria-current="page">Interactive</a><a href="./metodo.html">Metodo</a></div>
+        <button class="theme-toggle" type="button" aria-label="Modalità scura" aria-pressed="false" title="Modalità scura" hidden>
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z"/></svg>
+          <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main class="article-page">
+      <p class="eyebrow">The Weekly Lab Interactive / Biologia / Esperimento 02</p>
+      <h1 id="biology-title">Una popolazione che cresce<span class="brand-dot">.</span></h1>
+      <p class="article-lead">Esplora un modello di crescita con risorse limitate.</p>
+      <noscript><p class="status">Attiva JavaScript per utilizzare i laboratori interattivi.</p></noscript>
+
+      <section id="biologia" class="lab-section" aria-labelledby="biology-title">
+        <p class="article-lead">Cosa succede quando una popolazione cresce in un ambiente con risorse limitate?</p>
+        <div class="experiment">
+          <div>
+            <p class="eyebrow">Modello logistico</p>
+            <h3>La crescita incontra un limite</h3>
+            <p>Partiamo da <strong>100 individui</strong>, in un ambiente con capacità di carico di <strong>1.000 individui</strong>. Modifica il tasso di crescita intrinseco.</p>
+            <label for="growth">Tasso di crescita annuo r</label>
+            <div class="range-row"><input id="growth" type="range" min="0" max="0.8" step="0.05" value="0.3"><output id="growth-value" for="growth">0,3</output></div>
+            <p class="experiment-note">Per anno, nel modello a tempo continuo</p>
+            <div class="results" aria-live="polite"><div><span>Popolazione iniziale</span><strong>100</strong></div><div><span>Dopo 10 anni</span><strong id="population-result">691</strong></div><div><span>Capacità di carico</span><strong>1.000</strong></div></div>
+          </div>
+          <figure class="population-figure">
+            <svg viewBox="0 0 320 210" role="img" aria-labelledby="chart-title chart-description">
+              <title id="chart-title">Crescita della popolazione</title><desc id="chart-description">Curva prevista nei primi dieci anni, da zero a mille individui.</desc>
+              <path class="chart-grid" d="M35 10V180H310 M35 95H310 M35 10H310"/>
+              <path id="population-curve" class="chart-curve" d=""/>
+              <text x="0" y="15">1.000</text><text x="10" y="100">500</text><text x="25" y="185">0</text><text x="35" y="203">0 anni</text><text x="265" y="203">10 anni</text>
+            </svg>
+            <figcaption>Previsione del modello, da 0 a 10 anni</figcaption>
+          </figure>
+        </div>
+        <div class="article-copy"><h3>Il modello, in breve</h3><p>All'aumentare della popolazione, la crescita rallenta verso la capacità di carico. Il modello descrive una popolazione ideale con parametri costanti: non include migrazioni, stagionalità, eventi casuali o variazioni delle risorse.</p><p class="formula">N(t) = K / [1 + ((K − N₀) / N₀) e<sup>−rt</sup>]</p><p>N₀ è la popolazione iniziale, K la capacità di carico, r il tasso intrinseco e t il tempo. I valori mostrati sono arrotondati.</p></div>
+      </section>
+
+      <p class="back-to-labs"><a href="./interactive.html?v=20270101-4">← Tutti i laboratori</a></p>
+    </main>
+    <footer class="footer"><div><p class="footer-brand">The Weekly Lab<span class="brand-dot">.</span></p><p>Scienza, Tecnologia e Open Source</p></div><p>La curiosità è un metodo.</p><a href="./index.html">Torna alla rivista ↑</a></footer>
+  </div>
+</body>
+</html>

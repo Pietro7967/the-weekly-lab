@@ -76,6 +76,8 @@ Il sito web ([pietro7967.github.io/the-weekly-lab](https://pietro7967.github.io/
 
 Il sito comprende anche **Interactive**, con esperimenti sulla dilatazione del tempo, sulla crescita di una popolazione e sulla diluizione di un acido, e una pagina di **Metodo e trasparenza** sui principi editoriali. Sono modelli didattici semplificati, non strumenti di laboratorio. La modalità scura segue inizialmente le preferenze del dispositivo e può essere cambiata dal menu; la scelta viene salvata nel browser, se disponibile.
 
+La pagina `interactive.html` presenta gli esperimenti per disciplina; le simulazioni hanno pagine dedicate (`fisica.html`, `biologia.html` e `chimica.html`). Il vecchio indirizzo `laboratori.html` resta disponibile.
+
 ---
 
 ## 🗂 Struttura del repository

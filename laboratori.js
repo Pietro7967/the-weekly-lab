@@ -35,7 +35,11 @@ function updateDilution() {
   document.querySelector("#ph-visual-value").textContent = decimal.format(ph);
 }
 
-growth.addEventListener("input", updatePopulation);
-water.addEventListener("input", updateDilution);
-updatePopulation();
-updateDilution();
+if (growth) {
+  growth.addEventListener("input", updatePopulation);
+  updatePopulation();
+}
+if (water) {
+  water.addEventListener("input", updateDilution);
+  updateDilution();
+}
