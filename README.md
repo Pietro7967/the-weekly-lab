@@ -1,43 +1,64 @@
-# The Weekly Lab
+<div align="center">
 
-Benvenuti in **The Weekly Lab**, una rivista indipendente dedicata alla scienza, alla tecnologia e all'open source. Nasce dalla curiosità e dal desiderio di rendere idee e scoperte accessibili a chi vuole capire il mondo, una lettura alla volta.
+# 🧪 The Weekly Lab
 
-> La scienza non si racconta per stupire, ma per comprendere.
+**Scienza, Tecnologia, Ricerca e Cultura Open Source**
 
-Il sito è statico e non richiede compilazione né dipendenze.
+*«La scienza non si racconta per stupire, ma per comprendere.»*
 
-## Pubblicazione su GitHub Pages
+[![Sito Online](https://img.shields.io/badge/Sito-GitHub_Pages-2563eb?style=flat-square&logo=github)](https://pietro7967.github.io/the-weekly-lab/)
+[![Formato](https://img.shields.io/badge/Formato-PDF_A4-dc2626?style=flat-square&logo=adobeacrobatreader)](https://pietro7967.github.io/the-weekly-lab/#archivio)
+[![Lingua](https://img.shields.io/badge/Lingua-Italiano-16a34a?style=flat-square)](#)
+[![Licenza](https://img.shields.io/badge/Stato-Attivo-0f172a?style=flat-square)](#)
 
-1. Copia tutti i file nella **root** del repository e pubblicali sul branch `main`.
-2. In **Settings → Pages**, scegli **GitHub Actions** come sorgente. Il workflow pubblica la root di `main` senza compilazione. Il sito sarà disponibile all'indirizzo indicato da GitHub Pages, anche se il repository è pubblicato in una sottocartella.
-3. In **Settings → Actions → General**, verifica che le Actions siano abilitate e possano scrivere sul repository. Eventuali regole di protezione di `main` devono consentire al bot di effettuare il push; altrimenti il workflow segnalerà un errore.
+[Ultima Edizione](https://pietro7967.github.io/the-weekly-lab/) · [Archivio Completo](https://pietro7967.github.io/the-weekly-lab/#archivio) · [Segnala un tema](https://github.com/Pietro7967/the-weekly-lab/issues)
 
-Per provare il sito in locale, dalla root esegui `python3 -m http.server 8000` e apri `http://localhost:8000/`. Aprire il file HTML direttamente non è sufficiente: il browser deve poter caricare `edizioni.json` via HTTP.
+</div>
 
-## Pubblicare un'edizione
+---
 
-Carica il PDF nella cartella `edizioni/` con un nome come `The_Weekly_Lab_Ed_01_2027-01-07.pdf`: il numero deve contenere solo cifre e la data deve essere valida, nel formato `YYYY-MM-DD`. Il workflow **Aggiorna edizioni** viene eseguito quando un PDF viene aggiunto, modificato o rimosso; può essere avviato anche manualmente dalla scheda **Actions**. I nomi non conformi vengono ignorati e segnalati nel log. Il workflow aggiorna `edizioni.json`, ordinando per data e numero decrescenti, e crea un commit solo se il catalogo è cambiato.
+## Indice
+- [Cos'è The Weekly Lab](#-cosè-the-weekly-lab)
+- [Approccio editoriale](#-approccio-editoriale)
+- [Struttura del repository](#-struttura-del-repository)
+- [Pubblicare una nuova edizione](#-pubblicare-una-nuova-edizione)
+- [Sincronizzazione con Google Drive](#-sincronizzazione-con-google-drive-opzionale)
+- [Sviluppo locale](#-sviluppo-locale)
+- [Contribuire e licenza](#-contribuire-e-licenza)
 
-L'edizione 00 iniziale è un esempio: il suo PDF non è incluso e i pulsanti restano nascosti. Per pubblicarla, carica un PDF con il nome indicato in `edizioni.json`. La sincronizzazione rimuove dal catalogo le edizioni prive di PDF, compreso l'esempio se il relativo PDF non è stato caricato.
+---
 
-Il workflow **Pubblica su Pages** pubblica la root di `main` anche dopo il completamento della sincronizzazione. Questo passaggio è necessario perché i commit creati con `GITHUB_TOKEN` non avviano un normale workflow su `push`.
+## 🔬 Cos'è The Weekly Lab
 
-## Personalizzare i contenuti
+**The Weekly Lab** è una pubblicazione periodica indipendente che unisce il rigore della letteratura scientifica alla leggibilità di un quotidiano classico. Questo repository ospita il codice sorgente del sito statico (pubblicato tramite **GitHub Pages**) e l'archivio digitale delle edizioni in formato PDF.
 
-Modifica `titolo`, `annoEditoriale` e l'elenco di stringhe `sommario` in `edizioni.json` dopo che il PDF è stato indicizzato. Puoi aggiungere anche altri campi editoriali: la sincronizzazione li conserva per i file già presenti. I campi `numero`, `data` e `fileName` sono invece ricavati dal nome del PDF. Le nuove edizioni ricevono un titolo predefinito e un sommario vuoto; l'anno editoriale può essere aggiunto manualmente.
+---
 
-### Sommari generati da Muse
+## 📖 Approccio editoriale
 
-Per visualizzare un sommario automatico, configura Muse affinché carichi, insieme a ogni PDF, un file JSON nella stessa cartella `edizioni/`, con lo stesso nome del PDF ma estensione `.json`. Ad esempio, per `The_Weekly_Lab_Ed_01_2027-01-07.pdf`, il file deve chiamarsi `The_Weekly_Lab_Ed_01_2027-01-07.json` e contenere esclusivamente un array JSON di stringhe:
+Ogni articolo principale è progettato su un **doppio livello di lettura** per restare accessibile senza rinunciare alla precisione tecnica:
 
-```json
-[
-  "Fisica: titolo o breve descrizione",
-  "Biologia: titolo o breve descrizione",
-  "Tecnologia e open source: titolo o breve descrizione"
-]
-```
+| Livello | Destinatario | Cosa include |
+| :--- | :--- | :--- |
+| **In poche parole** | *Outsider* (lettore curioso) | Sintesi chiara in 1–2 frasi, contesto e perché la scoperta conta. |
+| **Sotto il cofano** | *Insider* (lettore tecnico) | Metodologia sperimentale, parametri quantitativi, limiti dei modelli e fonti originali. |
 
-Il workflow legge il file anche se arriva dopo il PDF e salva il contenuto in `sommarioAutomatico`. Un `sommario` manuale non vuoto ha sempre la precedenza e non viene modificato. Se il JSON non è valido il workflow termina con un errore, senza aggiornare il catalogo. Senza il file JSON non viene generato alcun sommario: il sito non estrae né riassume autonomamente il PDF.
+**Aree monitorate:**
+`Fisica e Astrofisica` · `Chimica e Materiali` · `Biologia e Neuroscienze` · `Informatica, IA e Open Source`
 
-Per rimuovere un'edizione, elimina il relativo PDF: alla successiva sincronizzazione sarà rimossa anche dal catalogo, con i suoi metadati.
+---
+
+## 🗂 Struttura del repository
+
+```text
+the-weekly-lab/
+├── index.html                        # Pagina principale (Ultima edizione + Archivio)
+├── styles.css                        # Stile editoriale tipografico e layout responsive
+├── app.js                            # Caricamento dinamico, ordinamento e anteprima PDF
+├── edizioni.json                     # Indice strutturato con metadati e sommari
+├── edizioni/                         # Archivio dei file PDF (5–6 pagine, formato A4)
+│   └── The_Weekly_Lab_Ed_00_2026-12-31.pdf
+├── .github/
+│   └── workflows/
+│       └── update-editions.yml       # Workflow automatico di aggiornamento indice
+└── README.md
