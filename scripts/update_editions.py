@@ -46,6 +46,16 @@ def main():
         )
         edition.setdefault("annoEditoriale", "")
         edition.setdefault("sommario", [])
+        summary_path = path.with_suffix(".json")
+        if summary_path.exists():
+            summary = json.loads(summary_path.read_text(encoding="utf-8"))
+            if not isinstance(summary, list) or not all(
+                isinstance(item, str) and item.strip() for item in summary
+            ):
+                raise ValueError(f"Sommario non valido: {summary_path.name}")
+            edition["sommarioAutomatico"] = summary
+        else:
+            edition.pop("sommarioAutomatico", None)
         editions.append(edition)
 
     editions.sort(key=lambda edition: (edition["data"], int(edition["numero"]), edition["numero"]), reverse=True)
