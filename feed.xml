@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>The Weekly Lab</title>
+    <link>https://pietro7967.github.io/the-weekly-lab/</link>
+    <description>Le edizioni di The Weekly Lab: scienza, tecnologia e open source.</description>
+    <language>it</language>
+    <item>
+      <title>Edizione 00 — 31 dicembre 2026</title>
+      <link>https://pietro7967.github.io/the-weekly-lab/edizioni/The_Weekly_Lab_Ed_00_2026-12-31.pdf</link>
+      <guid isPermaLink="true">https://pietro7967.github.io/the-weekly-lab/edizioni/The_Weekly_Lab_Ed_00_2026-12-31.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Frontiera: una stella che richiama l'atmosfera del suo pianeta · Fisica: elio in fuga, galassie primordiali, 49 qubit · Chimica e materiali, Biologia, Tecnologia e open source</description>
+    </item>
+  </channel>
+</rss>

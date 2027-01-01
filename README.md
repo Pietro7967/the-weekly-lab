@@ -78,6 +78,8 @@ Il sito comprende anche **Interactive**, con esperimenti sulla dilatazione del t
 
 La pagina `interactive.html` presenta gli esperimenti per disciplina; le simulazioni hanno pagine dedicate (`fisica.html`, `biologia.html` e `chimica.html`). Il vecchio indirizzo `laboratori.html` resta disponibile.
 
+Il [feed RSS](https://pietro7967.github.io/the-weekly-lab/feed.xml) permette di seguire le nuove edizioni con un lettore RSS, senza iscrizione email. Il workflow aggiorna il feed insieme al catalogo quando cambiano i PDF, i sommari JSON o `edizioni.json`; per rigenerarlo localmente esegui `python3 scripts/generate_feed.py`. Se cambia il dominio del sito, aggiorna `SITE_URL` nello script e rigenera il feed.
+
 ---
 
 ## 🗂 Struttura del repository
