@@ -7,6 +7,7 @@
   <meta name="description" content="The Weekly Lab: una rivista indipendente di scienza, tecnologia e open source.">
   <title>The Weekly Lab — Scienza, Tecnologia e Open Source</title>
   <link rel="stylesheet" href="./styles.css">
+  <script src="./theme.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body id="top">
@@ -25,6 +26,12 @@
         <span>Idee, scoperte e strumenti per capire</span>
         <span>Una lettura alla volta <span class="accent-mark">✳</span></span>
       </div>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="#archivio">Archivio</a>
+        <a href="./interactive.html">Interactive</a>
+        <a href="./metodo.html">Metodo e trasparenza</a>
+        <button class="theme-toggle" type="button" aria-pressed="false" hidden>Modalità scura</button>
+      </nav>
     </header>
 
     <main>
@@ -49,6 +56,16 @@
           </div>
         </div>
         <div id="archive" class="archive-grid" aria-live="polite"></div>
+      </section>
+      <section class="explore-section" aria-labelledby="explore-heading">
+        <div class="section-heading">
+          <div><span class="eyebrow"><span class="section-number">03</span> Oltre la pagina</span><h2 id="explore-heading">Esplorare per comprendere</h2></div>
+          <p class="archive-intro">Idee e strumenti per guardare la scienza da un'altra prospettiva.</p>
+        </div>
+        <div class="explore-grid">
+          <article class="explore-card"><span class="eyebrow">Interactive / 01</span><h3>Il tempo è relativo</h3><p>Un esperimento interattivo per scoprire come cambia il tempo a velocità vicine a quella della luce.</p><a href="./interactive.html">Entra nel laboratorio →</a></article>
+          <article class="explore-card"><span class="eyebrow">La nostra bussola</span><h3>Metodo e trasparenza</h3><p>Fonti, incertezza e correzioni: i principi per raccontare la scienza con responsabilità.</p><a href="./metodo.html">Leggi i principi →</a></article>
+        </div>
       </section>
     </main>
 

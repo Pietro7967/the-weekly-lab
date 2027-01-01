@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Esplora la dilatazione del tempo nella relatività ristretta con una simulazione interattiva.">
+  <title>Il tempo è relativo — The Weekly Lab Interactive</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./theme.js" defer></script>
+  <script src="./interactive.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="sub-header">
+      <a class="sub-brand" href="./index.html">The Weekly Lab<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="./index.html">Magazine</a><a href="./interactive.html" aria-current="page">Interactive</a><a href="./metodo.html">Metodo</a>
+        <button class="theme-toggle" type="button" aria-pressed="false" hidden>Modalità scura</button>
+      </nav>
+    </header>
+    <main class="article-page">
+      <p class="eyebrow">The Weekly Lab Interactive / Esperimento 01</p>
+      <h1>Il tempo è relativo<span class="brand-dot">.</span></h1>
+      <p class="article-lead">Quanto tempo trascorre su un'astronave che viaggia vicino alla velocità della luce? Esplora la relatività ristretta cambiando la velocità.</p>
+      <section class="experiment" aria-labelledby="experiment-heading">
+        <div><p class="eyebrow">Un esperimento mentale</p><h2 id="experiment-heading">Due orologi, un viaggio</h2>
+          <p>Nel sistema di riferimento della Terra trascorrono <strong>10 anni</strong>. L'astronave viaggia a velocità costante rispetto alla Terra.</p>
+          <label for="speed">Velocità dell'astronave</label>
+          <div class="range-row"><input id="speed" type="range" min="0" max="99.9" step="0.1" value="80"><output id="speed-value" for="speed">80%</output></div>
+          <p class="experiment-note">Percentuale della velocità della luce, c</p>
+          <div class="results" aria-live="polite"><div><span>Tempo sulla Terra</span><strong>10 anni</strong></div><div><span>Tempo sull'astronave</span><strong id="ship-time">6 anni</strong></div><div><span>Fattore di Lorentz γ</span><strong id="gamma">1,67</strong></div></div>
+          <noscript>Attiva JavaScript per modificare la velocità e aggiornare i risultati.</noscript>
+        </div>
+        <div class="orbit-art" aria-hidden="true"><div class="orbit-ring"><span class="orbit-ship">✦</span><span class="orbit-center">c</span></div><span class="art-caption">Un altro punto di vista sul tempo</span></div>
+      </section>
+      <div class="article-copy">
+        <h2>Cosa stiamo osservando?</h2>
+        <p>Nel sistema terrestre, l'orologio a bordo dell'astronave in moto accumula meno tempo rispetto a un orologio fermo sulla Terra. A velocità ordinarie la differenza è minuscola; diventa significativa avvicinandosi a c.</p>
+        <p class="formula">Δτ = Δt √(1 − v²/c²) &nbsp; · &nbsp; γ = 1 / √(1 − v²/c²)</p>
+        <p>Qui Δt è l'intervallo misurato nel sistema terrestre e Δτ il tempo proprio trascorso a bordo. La simulazione confronta un segmento di moto rettilineo uniforme: non descrive accelerazione, gravità o un viaggio di andata e ritorno. Un'astronave con massa non può raggiungere la velocità della luce.</p>
+        <p>Per approfondire la relatività: <a href="https://www.einstein-online.info/en/" target="_blank" rel="noopener noreferrer">Einstein Online ↗</a>.</p>
+      </div>
+    </main>
+    <footer class="footer"><div><p class="footer-brand">The Weekly Lab<span class="brand-dot">.</span></p><p>Scienza, Tecnologia e Open Source</p></div><p>La curiosità è un metodo.</p><a href="./index.html">Torna alla rivista ↑</a></footer>
+  </div>
+</body>
+</html>
