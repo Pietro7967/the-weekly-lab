@@ -1,0 +1,22 @@
+{
+  "testata": {
+    "nome": "The Weekly Lab",
+    "sottotitolo": "Scienza, Tecnologia e Open Source",
+    "motto": "La scienza non si racconta per stupire, ma per comprendere."
+  },
+  "edizioni": [
+    {
+      "numero": "00",
+      "annoEditoriale": "Anno I",
+      "data": "2026-12-31",
+      "titolo": "Edizione 00 — 31 dicembre 2026",
+      "fileName": "The_Weekly_Lab_Ed_00_2026-12-31.pdf",
+      "sommario": [
+        "Frontiera: una stella che richiama l'atmosfera del suo pianeta",
+        "Fisica: elio in fuga, galassie primordiali, 49 qubit",
+        "Chimica e materiali, Biologia, Tecnologia e open source"
+      ],
+      "disponibile": false
+    }
+  ]
+}

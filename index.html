@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="The Weekly Lab: una rivista indipendente di scienza, tecnologia e open source.">
+  <title>The Weekly Lab — Scienza, Tecnologia e Open Source</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="top">
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="utility-bar">
+        <span>Una pubblicazione indipendente</span>
+        <a href="#archivio">Esplora l'archivio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="brand">
+        <p class="brand-kicker">Scienza, Tecnologia e Open Source</p>
+        <h1>The Weekly Lab<span class="brand-dot">.</span></h1>
+        <p class="motto">«La scienza non si racconta per stupire, ma per comprendere.»</p>
+      </div>
+      <div class="masthead-bottom">
+        <span>Idee, scoperte e strumenti per capire</span>
+        <span>Una lettura alla volta <span class="accent-mark">✳</span></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="latest-section" aria-labelledby="latest-heading">
+        <div class="section-heading">
+          <div><span class="eyebrow"><span class="section-number">01</span> In primo piano</span><h2 id="latest-heading">Ultima edizione</h2></div>
+          <span class="section-aside">La nostra lettura più recente</span>
+        </div>
+        <div id="latest" aria-live="polite"><p class="status">Caricamento delle edizioni…</p></div>
+      </section>
+
+      <section class="archive-section" id="archivio" aria-labelledby="archive-heading">
+        <div class="section-heading archive-heading">
+          <div><span class="eyebrow"><span class="section-number">02</span> Da conservare</span><h2 id="archive-heading">Archivio edizioni</h2></div>
+          <p class="archive-intro">Un posto per ritrovare le domande, le idee e le storie che abbiamo raccolto nel tempo.</p>
+        </div>
+        <div class="archive-toolbar">
+          <p class="archive-count" id="archive-count" aria-live="polite">Le edizioni precedenti</p>
+          <div class="filters">
+            <label class="search-field"><span class="sr-only">Cerca nell'archivio</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Cerca per numero o parola"></label>
+            <label class="year-field"><span class="sr-only">Filtra per anno</span><select id="year"><option value="">Tutti gli anni</option></select></label>
+          </div>
+        </div>
+        <div id="archive" class="archive-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div><p class="footer-brand">The Weekly Lab<span class="brand-dot">.</span></p><p>Scienza, Tecnologia e Open Source</p></div>
+      <p>Una pubblicazione indipendente.<br>Fatta per chi non smette di chiedersi perché.</p>
+      <a href="#top" id="back-to-top">Torna su ↑</a>
+    </footer>
+  </div>
+
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="reader-header"><div><span class="eyebrow">Sala di lettura</span><h2 id="reader-title">Anteprima PDF</h2></div><button id="close-reader" class="close-button" type="button" aria-label="Chiudi anteprima">×</button></div>
+    <iframe id="pdf-frame" title="Anteprima dell'edizione in PDF"></iframe>
+    <p class="reader-fallback">Non visualizzi il documento? <a id="open-pdf" target="_blank" rel="noopener noreferrer">Apri il PDF in una nuova scheda ↗</a></p>
+  </dialog>
+</body>
+</html>
